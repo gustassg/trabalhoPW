@@ -1,0 +1,35 @@
+<!DOCTYPE html> 
+<html lang="en"> <!-- Este é um comentário em HTML -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gustavo dos Santos Silva Gualberto</title>
+    <link rel="stylesheet" href="style.css">
+</head>  <!--Mudar a cor de da página-->
+    <style> 
+     body{ 
+        background-color: rgb(193, 233, 248);
+        text-align: center;
+    }
+    </style>
+<body>
+    <!--Dois títulos inicias do site--> 
+    <h1 id="titulo-principal">Bem-vindo ao meu site. Acompanhe um pouco da minha trajetória.</h1>
+    <h2 id="titulo-secundario">Oi, sou o Gustavo. Estou começando minha jornada na área de TI, explorando tudo sobre programação e inovação.</h2>
+    
+    <div class="subtitulo-centralizar "> <!--div com 4 botões interativos no site, em cada click roda a função mudar conteúdo com o parâmetro pertinente para ela-->
+        <h2 class ="subtitulo" onclick="mudarconteudo('quem_eu_sou')">Quem eu sou 👨🏻‍💻</h2>
+        <h2 class ="subtitulo" onclick="mudarconteudo('minha_formacao')">Minha formação educacional 🎓</h2>  <!--Criaçao da classe subtítulo para todos os botões-->
+        <h2 class ="subtitulo" onclick="mudarconteudo('meu_portifolio')">Meu portifólio 📓</h2> 
+        <h2 class ="subtitulo" onclick="mudarconteudo('contato')">Entre em contato 💬</h2>
+    </div>
+
+    <hr> <!--Linha horizontal que separa os botões do conteúdo mostrado abaixo deles-->
+    
+    <div id="botaoselecionarconteudo"> <!--div que vai ter seu conteúdo alterado pela função após a interação com algum botão-->
+        <p id="botaoinicial">Aperte em um dos tópicos acima para saber mais! 🖥️</p> <!--Mensagem inicial no site sem alteração-->
+    </div>
+
+    <script src="interact.js"></script>
+</body>
+</html>

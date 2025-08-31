@@ -1,0 +1,161 @@
+#titulo-principal { /*Personalização do título principal*/ 
+    text-align: center;
+    color: rgb(31, 45, 49);
+    margin-top: 80px;
+    margin-bottom: 10px;
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#titulo-secundario { /*Personalização do título secundário*/ 
+    text-align: center;
+    color: rgb(31, 45, 49);
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.subtitulo-centralizar { /*Layout para os 4 botões principais, deixando-os em link e centralizados*/ 
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /*Quebra de linha para o título que ultrapassar a largura de tela do dispositivo que está acessando*/ 
+    gap: 85px;
+}
+
+.subtitulo { /*Personalização para os 4 botões*/ 
+    cursor: pointer; /*mudar o cursor do mouse para o símbolo de clique quando passar por cima da caixa*/
+    color: rgb(31, 54, 80);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 23px;
+    margin: 50px;
+    padding: 10px 20px;
+    background-color: #dbf2fd;
+    border-radius: 15px; /*borda da caixa ficar com cantos arredondados*/
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /*Sombrear a parte de paixo das minhas caixas, com 0 para todos os parâmetros RGB com 10% de opacidade (alpha) */
+}
+
+.subtitulo:hover {/*efeito do hover ao passar o cursor por cima dos botões da caixa ficar com cantos arredondados*/
+    background-color: #d7eeff;
+    transform: scale(1.05);
+    transition: all 0.2s ease;
+}
+
+#botaoinicial { /*personalizar o texto inicial antes da interação com algum dos quatro botões*/
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: rgb(31, 54, 80);
+    text-align: center;
+    margin: 0;
+    padding: 10px;
+}
+
+#botaoselecionarconteudo { /*layout base para as novas caixas que surgiram de acordo com o botão apertado*/
+    margin: 50px auto; /*auto na horizontal para centralizar o botão*/
+    padding: 15px 35px;
+    border-radius: 15px;
+    background-color: #dbf2fd;
+    max-width: 650px; /*ajustar o tamanho máximo do botão para o div não ocupar toda a largura da página*/
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.estilo-quemsou { /*personalizar o texto ao apertar o botão quem sou*/
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;  /* tamanho do texto interno */
+    text-align: left; /* alinhamento do conteúdo */
+    background-color: #dbf2fd; /* cor de fundo específica */
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.estilo-formacao { /*personalizar o texto ao apertar o botão minha formação educacional*/
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px; 
+    text-align: justify; 
+    background-color: #dbf2fd; 
+    border-radius: 15px;
+    line-height: 1.5;
+    word-spacing: -0.1px;
+}
+
+.estilo-portifolio { /*personalizar o texto ao apertar o botão de portifólio*/
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;     
+    background-color: #dbf2fd;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+.estilo-portifolio button { /*personalizar botão de enviar do portifólio*/
+    width: 300px;             
+    padding: 10px 20px;       
+    margin: 10px;              
+    border-radius: 10px;      /*cantos arredondados*/
+    border: none;             /*sem borda*/
+    background-color: #dbf2fd; 
+    color: rgb(31, 54, 80);    
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    cursor: pointer;           /*muda o cursor para indicar click do mouse*/
+    transition: all 0.2s ease; /*ajustar a velocidade de mudanças de estilo que ocorrerão no botão */
+}
+
+hr { /*personalizar a linha que separa o 4 botões do conteúdo de cada um*/
+    border: none;          /* tirar o padrão de linha*/
+    border-top: 2px solid #333; 
+    margin: 50px auto;    
+    width: 70%;            /* controla largura da linha para não preencher toda a horizontal*/
+}
+
+.paragrafouropreto { /*personalizar o parágrafo presente abaixo da foto em quem eu sou*/
+    font-size: 15px; 
+    font-style: italic; 
+    color: #333;
+    text-align: center;
+}
+
+.form-contato { /*personalizar o texto do formulário*/
+    font-family: Arial, Helvetica, sans-serif;  
+    text-align: center;                          
+    background-color: #dbf2fd;                  
+    padding: 25px 20px;                         
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.form-contato form { /*personaliza o layout de enviar formulário*/
+    display: flex;
+    flex-direction: column; /*organizar os elementos em coluna*/
+    align-items: center;
+    gap: 15px;           /*adicionar espaço entre os elementos do formulário*/
+    width: 100%;  
+}
+
+.form-contato input,.form-contato textarea { /*personaliza os elementos inputs dentro da caixa de texto e a prória caixa*/
+    width: 80%;                         
+    padding: 12px;                       
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    resize: none;  /* impossibilitar de que a seja redimensionável manualmente*/
+}
+
+.form-contato button { /*personaliza o botão de enviar formulário*/
+    padding: 12px 25px;
+    border-radius: 10px;
+    background-color: #dbf2fd;           /* mesma cor do site */
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(31, 54, 80);
+    transition: all 0.2s ease;
+}
+
+.form-contato button:hover {/*adiciona o efeito de hover ao botão*/
+    background-color: #d7eeff;
+    transform: scale(1.05);
+}
